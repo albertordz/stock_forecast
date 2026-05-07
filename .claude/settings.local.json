@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(pip3 install *)",
+      "Bash(/tmp/inv_venv/bin/pip install *)",
+      "Bash(/tmp/inv_venv/bin/python3 -c ' *)",
+      "Bash(/tmp/inv_venv/bin/python3 *)",
+      "Bash(venv/bin/pip install *)",
+      "Bash(venv/bin/python3 --version)",
+      "Bash(venv/bin/python3 *)",
+      "Bash(venv/bin/streamlit run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8501)",
+      "Bash(venv/bin/pip show *)"
+    ]
+  }
+}
